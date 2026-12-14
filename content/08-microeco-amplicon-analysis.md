@@ -2,7 +2,7 @@
 
 这一篇记录如何把 R 包 `microeco` 的官方扩增子流程整理成一个可复用、可验证、可部署的 Codex Skill。目标不是收藏一段代码，而是让 Codex 在新的 16S/ITS 项目里能够按照明确边界完成预处理、探索分析、可视化并写出有证据支撑的结论。
 
-项目仓库：https://github.com/1w1016/microeco-amplicon-analysis
+项目仓库：https://github.com/Zengjia12/microeco-amplicon-analysis
 
 ## 先确定 Skill 的边界
 
@@ -111,13 +111,13 @@ Rscript scripts/summarize_results.R --outdir RESULTS
 PowerShell：
 
 ```powershell
-git clone https://github.com/1w1016/microeco-amplicon-analysis.git "$HOME\.codex\skills\microeco-amplicon-analysis"
+git clone https://github.com/Zengjia12/microeco-amplicon-analysis.git "$HOME\.codex\skills\microeco-amplicon-analysis"
 ```
 
 macOS/Linux：
 
 ```bash
-git clone https://github.com/1w1016/microeco-amplicon-analysis.git "$HOME/.codex/skills/microeco-amplicon-analysis"
+git clone https://github.com/Zengjia12/microeco-amplicon-analysis.git "$HOME/.codex/skills/microeco-amplicon-analysis"
 ```
 
 重新开启 Codex 对话后调用：
